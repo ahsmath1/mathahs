@@ -1,12 +1,26 @@
 {
-  "name": "Compagnon Maths V4 — Préparation concours L1",
-  "short_name": "Compagnon Maths V4",
-  "lang": "fr",
-  "start_url": "./",
+  "name": "Gestion de classe",
+  "short_name": "Gestion de classe",
+  "description": "Gestion de classe — présence, évaluations, suivi pédagogique et rapports, hors connexion",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f6f3",
-  "theme_color": "#263238",
-  "description": "Parcours progressif en algèbre et analyse : compréhension, raisonnement, exercices et maîtrise.",
-  "icons": [],
-  "version": "4.0.0"
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
